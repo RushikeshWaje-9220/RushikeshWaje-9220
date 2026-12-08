@@ -32,7 +32,7 @@ I turn messy business data into clear dashboards and decisions. I am currently t
 ### Portfolio projects
 | Project | What it answers | Stack | Repo |
 |---|---|---|---|
-| Customer Churn & Retention | Which customers will churn, and which are worth saving? | SQL, Python, statsmodels |  |
+| Customer Churn & Retention | Which customers will churn, and which are worth saving? | SQL, Python, statsmodels | https://github.com/RushikeshWaje-9220/telco-churn-retention.git |
 | Sales Performance & Revenue Leakage | Where is revenue leaking? | SQLite, Python, Power BI | _add link_ |
 | Automated MIS Reporting System | Daily/weekly/monthly reports without manual work | Excel, Power Query, VBA, Power BI | https://github.com/RushikeshWaje-9220/mis-reporting-system.git |
 | E-Commerce Funnel & Cohort Analysis | Where do shoppers drop off? Which cohorts retain? | MySQL, Python, Power BI | _add link_ |
